@@ -5,3 +5,8 @@ class MenuSerializer(ModelSerializer):
     class Meta:
         model = Menu
         fields = ['title', 'price', 'inventory']
+
+class BookingSerializer(ModelSerializer):
+    class Meta:
+        model = Booking
+        fields = '__all__'
