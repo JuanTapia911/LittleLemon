@@ -1,6 +1,7 @@
 asgiref==3.8.1
 Django==5.2.1
 djangorestframework==3.16.0
+djoser==2.3.3
 dotenv==0.9.9
 mysqlclient==2.2.7
 python-dotenv==1.1.0
